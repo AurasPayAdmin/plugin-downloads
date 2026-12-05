@@ -6,6 +6,7 @@ Choose the integration that matches your checkout. Use **WooCommerce** for store
 | --- | --- | --- |
 | WooCommerce | [Crypto Payments for WooCommerce](https://wordpress.org/plugins/auras-pay-for-woocommerce/) | Install from WordPress, then configure AURAS Pay under WooCommerce → Settings → Payments. |
 | WordPress without WooCommerce | [AURAS Pay for WordPress](https://wordpress.org/plugins/auras-pay/) | Install from Plugins → Add New Plugin. Follow the listing's setup instructions for payment pages. |
+| OpenCart 4 | [OpenCart Marketplace](https://www.opencart.com/index.php?route=marketplace/extension/info&extension_id=48958) | [Download 1.0.2](https://github.com/AurasPayAdmin/plugin-downloads/releases/download/opencart-v1.0.2/auraspay.ocmod.zip). Keep the filename `auraspay.ocmod.zip`. For upgrades, read the [release notes](https://github.com/AurasPayAdmin/plugin-downloads/releases/tag/opencart-v1.0.2) first. |
 | Odoo 19 | [AURAS Pay payment provider](https://apps.odoo.com/apps/modules/19.0/payment_auraspay) | Use an Odoo environment that accepts custom modules. Install the module and configure the payment provider. |
 | Dart and Flutter | [auraspay on pub.dev](https://pub.dev/packages/auraspay) | Run `dart pub add auraspay` in your server project. Send only the checkout URL to the app. |
 
