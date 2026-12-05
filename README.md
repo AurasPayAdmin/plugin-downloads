@@ -1,13 +1,22 @@
-# AURAS Pay plugin downloads
+# AURAS Pay payment plugins and Dart SDK
 
-Choose the installer for your store below. You do not need a GitHub account.
+Choose the integration that matches your checkout. Use **WooCommerce** for store orders and the **standalone WordPress plugin** for payment pages without WooCommerce. You do not need a GitHub account to open the listings below.
 
-| Platform | Installable ZIP | Setup and updates |
+| Platform | Official listing | Where to start |
 | --- | --- | --- |
-| WooCommerce | [Download 1.5.3](https://github.com/AurasPayAdmin/plugin-downloads/releases/download/woocommerce-v1.5.3/auras-pay-for-woocommerce-1.5.3.zip) | [WordPress plugin directory](https://wordpress.org/plugins/auras-pay-for-woocommerce/) |
+| WooCommerce | [Crypto Payments for WooCommerce](https://wordpress.org/plugins/auras-pay-for-woocommerce/) | Install from WordPress, then configure AURAS Pay under WooCommerce → Settings → Payments. |
+| WordPress without WooCommerce | [AURAS Pay for WordPress](https://wordpress.org/plugins/auras-pay/) | Install from Plugins → Add New Plugin. Follow the listing's setup instructions for payment pages. |
+| Odoo 19 | [AURAS Pay payment provider](https://apps.odoo.com/apps/modules/19.0/payment_auraspay) | Use an Odoo environment that accepts custom modules. Install the module and configure the payment provider. |
+| Dart and Flutter | [auraspay on pub.dev](https://pub.dev/packages/auraspay) | Run `dart pub add auraspay` in your server project. Send only the checkout URL to the app. |
 
-For WooCommerce, go to **Plugins > Add New Plugin > Upload Plugin** in WordPress and select the ZIP. Back up your store before updating. Check the WordPress directory for newer versions.
+The listings show the versions published on each platform. Check compatibility before upgrading, back up your store and test on staging. Confirm that a signed notification updates the matching order exactly once before enabling live payments. A browser redirect alone is not proof of payment.
 
-[Browse releases and checksums](https://github.com/AurasPayAdmin/plugin-downloads/releases). Use the named installer under **Assets**. GitHub's automatic **Source code** archives and **Code > Download ZIP** contain this index, not the plugin.
+## Manual WooCommerce installation
 
-Never share API keys or webhook secrets in a public issue.
+[Download WooCommerce 1.5.3 (ZIP)](https://github.com/AurasPayAdmin/plugin-downloads/releases/download/woocommerce-v1.5.3/auras-pay-for-woocommerce-1.5.3.zip) · [Release notes and checksum](https://github.com/AurasPayAdmin/plugin-downloads/releases/tag/woocommerce-v1.5.3)
+
+In WordPress, choose **Plugins → Add New Plugin → Upload Plugin** and select the ZIP. For newer versions, check the WordPress directory above. GitHub's **Code → Download ZIP** and automatic **Source code** archives contain this index, not an installer.
+
+[API documentation](https://auraspay.com/api-docs) · [Contact AURAS Pay](https://auraspay.com/contact)
+
+Keep API keys and webhook secrets on your server. Never include them in a public issue or screenshot.
